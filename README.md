@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/kratikksharma/DSA/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/kratikksharma/DSA/tree/master/0263-ugly-number) |
 | [0264-ugly-number-ii](https://github.com/kratikksharma/DSA/tree/master/0264-ugly-number-ii) |
+| [0268-missing-number](https://github.com/kratikksharma/DSA/tree/master/0268-missing-number) |
 | [0326-power-of-three](https://github.com/kratikksharma/DSA/tree/master/0326-power-of-three) |
 | [0509-fibonacci-number](https://github.com/kratikksharma/DSA/tree/master/0509-fibonacci-number) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/kratikksharma/DSA/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
@@ -62,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/kratikksharma/DSA/tree/master/0200-number-of-islands) |
 | [0209-minimum-size-subarray-sum](https://github.com/kratikksharma/DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0239-sliding-window-maximum](https://github.com/kratikksharma/DSA/tree/master/0239-sliding-window-maximum) |
+| [0268-missing-number](https://github.com/kratikksharma/DSA/tree/master/0268-missing-number) |
 | [0496-next-greater-element-i](https://github.com/kratikksharma/DSA/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/kratikksharma/DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/kratikksharma/DSA/tree/master/0852-peak-index-in-a-mountain-array) |
@@ -91,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/kratikksharma/DSA/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/kratikksharma/DSA/tree/master/0035-search-insert-position) |
 | [0209-minimum-size-subarray-sum](https://github.com/kratikksharma/DSA/tree/master/0209-minimum-size-subarray-sum) |
+| [0268-missing-number](https://github.com/kratikksharma/DSA/tree/master/0268-missing-number) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/kratikksharma/DSA/tree/master/0852-peak-index-in-a-mountain-array) |
 ## Ternary Search
 |  |
@@ -106,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/kratikksharma/DSA/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/kratikksharma/DSA/tree/master/0136-single-number) |
 | [0231-power-of-two](https://github.com/kratikksharma/DSA/tree/master/0231-power-of-two) |
+| [0268-missing-number](https://github.com/kratikksharma/DSA/tree/master/0268-missing-number) |
 | [0784-letter-case-permutation](https://github.com/kratikksharma/DSA/tree/master/0784-letter-case-permutation) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/kratikksharma/DSA/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Prefix Sum
@@ -125,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/kratikksharma/DSA/tree/master/0036-valid-sudoku) |
 | [0202-happy-number](https://github.com/kratikksharma/DSA/tree/master/0202-happy-number) |
 | [0264-ugly-number-ii](https://github.com/kratikksharma/DSA/tree/master/0264-ugly-number-ii) |
+| [0268-missing-number](https://github.com/kratikksharma/DSA/tree/master/0268-missing-number) |
 | [0496-next-greater-element-i](https://github.com/kratikksharma/DSA/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/kratikksharma/DSA/tree/master/0560-subarray-sum-equals-k) |
 | [1512-number-of-good-pairs](https://github.com/kratikksharma/DSA/tree/master/1512-number-of-good-pairs) |
@@ -165,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0075-sort-colors](https://github.com/kratikksharma/DSA/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/kratikksharma/DSA/tree/master/0088-merge-sorted-array) |
+| [0268-missing-number](https://github.com/kratikksharma/DSA/tree/master/0268-missing-number) |
 ## Quicksort
 |  |
 | ------- |
