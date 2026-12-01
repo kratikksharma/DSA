@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/kratikksharma/DSA/tree/master/0189-rotate-array) |
 | [0200-number-of-islands](https://github.com/kratikksharma/DSA/tree/master/0200-number-of-islands) |
 | [0209-minimum-size-subarray-sum](https://github.com/kratikksharma/DSA/tree/master/0209-minimum-size-subarray-sum) |
+| [0217-contains-duplicate](https://github.com/kratikksharma/DSA/tree/master/0217-contains-duplicate) |
 | [0239-sliding-window-maximum](https://github.com/kratikksharma/DSA/tree/master/0239-sliding-window-maximum) |
 | [0268-missing-number](https://github.com/kratikksharma/DSA/tree/master/0268-missing-number) |
 | [0496-next-greater-element-i](https://github.com/kratikksharma/DSA/tree/master/0496-next-greater-element-i) |
@@ -128,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/kratikksharma/DSA/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0036-valid-sudoku](https://github.com/kratikksharma/DSA/tree/master/0036-valid-sudoku) |
 | [0202-happy-number](https://github.com/kratikksharma/DSA/tree/master/0202-happy-number) |
+| [0217-contains-duplicate](https://github.com/kratikksharma/DSA/tree/master/0217-contains-duplicate) |
 | [0264-ugly-number-ii](https://github.com/kratikksharma/DSA/tree/master/0264-ugly-number-ii) |
 | [0268-missing-number](https://github.com/kratikksharma/DSA/tree/master/0268-missing-number) |
 | [0496-next-greater-element-i](https://github.com/kratikksharma/DSA/tree/master/0496-next-greater-element-i) |
@@ -170,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0075-sort-colors](https://github.com/kratikksharma/DSA/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/kratikksharma/DSA/tree/master/0088-merge-sorted-array) |
+| [0217-contains-duplicate](https://github.com/kratikksharma/DSA/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/kratikksharma/DSA/tree/master/0268-missing-number) |
 ## Quicksort
 |  |
