@@ -89,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/kratikksharma/DSA/tree/master/0202-happy-number) |
 | [0344-reverse-string](https://github.com/kratikksharma/DSA/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/kratikksharma/DSA/tree/master/0345-reverse-vowels-of-a-string) |
+| [3884-first-matching-character-from-both-ends](https://github.com/kratikksharma/DSA/tree/master/3884-first-matching-character-from-both-ends) |
 ## Binary Search
 |  |
 | ------- |
@@ -166,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0784-letter-case-permutation](https://github.com/kratikksharma/DSA/tree/master/0784-letter-case-permutation) |
 | [0796-rotate-string](https://github.com/kratikksharma/DSA/tree/master/0796-rotate-string) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/kratikksharma/DSA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [3884-first-matching-character-from-both-ends](https://github.com/kratikksharma/DSA/tree/master/3884-first-matching-character-from-both-ends) |
 ## Trie
 |  |
 | ------- |
