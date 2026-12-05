@@ -70,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/kratikksharma/DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0643-maximum-average-subarray-i](https://github.com/kratikksharma/DSA/tree/master/0643-maximum-average-subarray-i) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/kratikksharma/DSA/tree/master/0852-peak-index-in-a-mountain-array) |
+| [0950-reveal-cards-in-increasing-order](https://github.com/kratikksharma/DSA/tree/master/0950-reveal-cards-in-increasing-order) |
 | [1480-running-sum-of-1d-array](https://github.com/kratikksharma/DSA/tree/master/1480-running-sum-of-1d-array) |
 | [1512-number-of-good-pairs](https://github.com/kratikksharma/DSA/tree/master/1512-number-of-good-pairs) |
 | [1672-richest-customer-wealth](https://github.com/kratikksharma/DSA/tree/master/1672-richest-customer-wealth) |
@@ -179,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/kratikksharma/DSA/tree/master/0088-merge-sorted-array) |
 | [0217-contains-duplicate](https://github.com/kratikksharma/DSA/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/kratikksharma/DSA/tree/master/0268-missing-number) |
+| [0950-reveal-cards-in-increasing-order](https://github.com/kratikksharma/DSA/tree/master/0950-reveal-cards-in-increasing-order) |
 ## Quicksort
 |  |
 | ------- |
@@ -232,6 +234,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/kratikksharma/DSA/tree/master/0258-add-digits) |
+| [0950-reveal-cards-in-increasing-order](https://github.com/kratikksharma/DSA/tree/master/0950-reveal-cards-in-increasing-order) |
 | [1518-water-bottles](https://github.com/kratikksharma/DSA/tree/master/1518-water-bottles) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/kratikksharma/DSA/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2073-time-needed-to-buy-tickets](https://github.com/kratikksharma/DSA/tree/master/2073-time-needed-to-buy-tickets) |
@@ -286,6 +289,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0225-implement-stack-using-queues](https://github.com/kratikksharma/DSA/tree/master/0225-implement-stack-using-queues) |
 | [0239-sliding-window-maximum](https://github.com/kratikksharma/DSA/tree/master/0239-sliding-window-maximum) |
 | [0649-dota2-senate](https://github.com/kratikksharma/DSA/tree/master/0649-dota2-senate) |
+| [0950-reveal-cards-in-increasing-order](https://github.com/kratikksharma/DSA/tree/master/0950-reveal-cards-in-increasing-order) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/kratikksharma/DSA/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2073-time-needed-to-buy-tickets](https://github.com/kratikksharma/DSA/tree/master/2073-time-needed-to-buy-tickets) |
 ## Sliding Window
