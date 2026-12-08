@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/kratikksharma/DSA/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/kratikksharma/DSA/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/kratikksharma/DSA/tree/master/0202-happy-number) |
+| [0204-count-primes](https://github.com/kratikksharma/DSA/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/kratikksharma/DSA/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/kratikksharma/DSA/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/kratikksharma/DSA/tree/master/0263-ugly-number) |
@@ -64,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/kratikksharma/DSA/tree/master/0136-single-number) |
 | [0189-rotate-array](https://github.com/kratikksharma/DSA/tree/master/0189-rotate-array) |
 | [0200-number-of-islands](https://github.com/kratikksharma/DSA/tree/master/0200-number-of-islands) |
+| [0204-count-primes](https://github.com/kratikksharma/DSA/tree/master/0204-count-primes) |
 | [0209-minimum-size-subarray-sum](https://github.com/kratikksharma/DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0217-contains-duplicate](https://github.com/kratikksharma/DSA/tree/master/0217-contains-duplicate) |
 | [0239-sliding-window-maximum](https://github.com/kratikksharma/DSA/tree/master/0239-sliding-window-maximum) |
@@ -110,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Enumeration
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/kratikksharma/DSA/tree/master/0204-count-primes) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/kratikksharma/DSA/tree/master/2778-sum-of-squares-of-special-elements) |
 ## Bit Manipulation
 |  |
@@ -245,6 +248,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/kratikksharma/DSA/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/kratikksharma/DSA/tree/master/0258-add-digits) |
 ## Bracket Sequences
 |  |
@@ -314,4 +318,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0649-dota2-senate](https://github.com/kratikksharma/DSA/tree/master/0649-dota2-senate) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/kratikksharma/DSA/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/kratikksharma/DSA/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/kratikksharma/DSA/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
