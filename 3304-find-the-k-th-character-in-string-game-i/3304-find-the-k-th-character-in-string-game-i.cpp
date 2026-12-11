@@ -9,7 +9,6 @@ public:
             }
             s = s + e;
         }
-
         return s[k - 1];
     }
 };
