@@ -1,14 +1,14 @@
 class Solution {
 public:
     char kthCharacter(int k) {
-        string s = "a";
-        while (s.length() < k) {
-            string e = "";
-            for (int i = 0; i < s.length(); i++) {
-                e += s[i] + 1;
+        int count = 0;
+        k--;
+        while (k > 0) {
+            if (k % 2 == 1) {
+                count++;
             }
-            s = s + e;
+            k /= 2;
         }
-        return s[k - 1];
+        return 'a' + (count % 26);
     }
 };
