@@ -180,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0649-dota2-senate](https://github.com/kratikksharma/DSA/tree/master/0649-dota2-senate) |
 | [0784-letter-case-permutation](https://github.com/kratikksharma/DSA/tree/master/0784-letter-case-permutation) |
 | [0796-rotate-string](https://github.com/kratikksharma/DSA/tree/master/0796-rotate-string) |
+| [1844-replace-all-digits-with-characters](https://github.com/kratikksharma/DSA/tree/master/1844-replace-all-digits-with-characters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/kratikksharma/DSA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3884-first-matching-character-from-both-ends](https://github.com/kratikksharma/DSA/tree/master/3884-first-matching-character-from-both-ends) |
 ## Trie
