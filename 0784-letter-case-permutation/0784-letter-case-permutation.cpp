@@ -5,11 +5,9 @@ public:
             ans.push_back(s);
             return;
         }
-
         if (isdigit(s[index])) {
             solve(s, index + 1, ans);
         }
-
         else {
             s[index] = toupper(s[index]);
             solve(s, index + 1, ans);
